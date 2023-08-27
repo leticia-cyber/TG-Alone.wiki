@@ -29,16 +29,16 @@
 - **5. Identifique os Principais Critérios de Qualidade para o produto:**
 
     **1.** Desempenho: 
-       -   O software deve atender as expectativas de desempenho declaradas e realizar suas funções conforme especificado.
+           O software deve atender as expectativas de desempenho declaradas e realizar suas funções conforme especificado.
     
     **2.**  Usabilidade:
-       -    O software deve ser fácil de usar e entender, mesmo sem a necessidade de instruções complexas. A interface do usuário deve ser 
+            O software deve ser fácil de usar e entender, mesmo sem a necessidade de instruções complexas. A interface do usuário deve ser 
             intuitiva.
 
     **3.**  Segurança:
-       -    O produto deve ser seguro de usar e não representar riscos indevidos para os usuários, assim como deve cumprir as normas e 
+            O produto deve ser seguro de usar e não representar riscos indevidos para os usuários, assim como deve cumprir as normas e 
             regulamentações de segurança aplicáveis.
 
     **4.**  Manutenção e Suporte:
-       -    O produto deve ser fácil de manter e reparar, caso seja necessário. Deve haver um suporte adequado para resolver problemas e 
+            O produto deve ser fácil de manter e reparar, caso seja necessário. Deve haver um suporte adequado para resolver problemas e 
             oferecer assistência.
