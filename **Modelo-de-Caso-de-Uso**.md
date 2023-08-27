@@ -19,38 +19,39 @@
     
 - **3. Caso de Uso Completo:**
     
-    [[UC001_TABELA.docx.docx] 
+   
+[UC001:TABELA.docx](https://github.com/leticia-cyber/TG-Alone/files/12448288/UC001.TABELA.docx)
 
     
     - Tabela
         
-         UC001 – Marcar horário
+         UC004 – Marcar horário
         
         Descrição Geral:
-          O caso de uso inicia-se quando o cliente deseja marcar um horário para realizar sua manicure. Ele abrirá o aplicativo e navegará pelas manicures e suas agendas disponíveis para encontrar um horário de preferência. O sistema deve reservar o horário para o cliente e notificar a manicure.
+          O caso de uso inicia-se quando o cliente deseja marcar um horário para realizar seu atendimento. Ele abrirá o aplicativo e navegará pelos profissionais de manicure e suas agendas disponíveis para encontrar um horário de preferência. Após escolher um horário o sistema deve reservá-lo, removê-lo das disponibilidades e notificar o salão.
           
         
         Atores:
-          Cliente, Sistema
+          Cliente
          
         
          Pré-condições:
-          - Deve haver horários disponíveis na agenda das manicures.
+          - Deve haver horários disponíveis na agenda dos manicures.
           - O cliente deve estar logado.
         
         Pós-condições:
-          - Horário reservado para o cliente e removido da agenda
-          como disponível.
+          - Horário reservado para o cliente e removido da agenda como disponível. 
+          - Notificação enviada ao salão.
         
         Fluxo Principal:
         
           1.   O cliente abre a página principal do aplicativo e seleciona a opção de manicures.
         
-          2.   O sistema exibirá a lista de todas manicures que trabalham no salão.
+          2.   O sistema exibirá a lista de todos os profissionais de manicure que trabalham no salão.
         
-          3.   O cliente escolhe a manicure de sua preferência.
+          3.   O cliente escolhe o profissional de sua preferência.
         
-          4.   O sistema exibe a agenda da manicure escolhida com todos os horários de atendimento disponíveis.
+          4.   O sistema exibe a agenda do profissional escolhido com todos os horários de atendimento disponíveis.
         
           5.   O cliente seleciona o horário de sua preferência.
         
@@ -62,7 +63,7 @@
         
         5.a Cliente não satisfeito com horários  
         
-        3.a O cliente não poderá comparecer ao atendimento em nenhum dos horários disponíveis de sua manicure de escolha e desiste de fazer a reserva. A operação é cancelada.
+        3.a O cliente não poderá comparecer ao atendimento em nenhum dos horários disponíveis de seu profissional de escolha e desiste de fazer a reserva. A operação é cancelada.
         
 - **4. Diagrama de Caso de Uso UML:**
 
