@@ -20,7 +20,9 @@
 - **3. Caso de Uso Completo:**
     
    
-[UC001:TABELA.docx](https://github.com/leticia-cyber/TG-Alone/files/12448288/UC001.TABELA.docx)
+   
+    [UC004:TABELA.docx](https://github.com/leticia-cyber/TG-Alone/files/12448295/UC004.TABELA.docx)
+
 
     
     - Tabela
@@ -55,9 +57,9 @@
         
           5.   O cliente seleciona o horário de sua preferência.
         
-          6.   O sistema reserva o horário escolhido para o cliente e o remove da disponibilidade da manicure.
+          6.   O sistema reserva o horário escolhido para o cliente e o remove da disponibilidade do manicure.
         
-          7.   O sistema envia uma notificação à manicure de que terá um atendimento no horário escolhido pelo cliente.
+          7.   O sistema envia uma notificação ao salão de que terá um atendimento no horário escolhido pelo cliente.
         
         Fluxo Alternativo: 
         
