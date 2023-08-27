@@ -20,7 +20,6 @@ Welcome to the TG-Alone wiki!
 
 ## Sobre esta equipe
 
----
 
 @Smidt Leticia 
 
