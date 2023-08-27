@@ -7,6 +7,7 @@
     O caso de uso inicia-se quando a secretária do salão de beleza deseja cadastrar a agenda de disponibilidades dos profissionais de manicure no ínicio da semana. Ela irá acessar o aplicativo e clicar na página de configuração. O sistema exibirá a página de configuração e a opção cadastrar horários. A secretária cadastra os horários disponíveis de cada profissional. O sistema atualiza a agenda.
     
     UC002 - Logar no Sistema
+    
     O caso de uso inicia-se quando o cliente deseja logar no aplicativo. O sistema solicitará o nome de usuário e a senha. O cliente irá preencher as informações e clicar no botão de login. O sistema validará a senha e, se correta, redirecionará o cliente à página principal do aplicativo. Se a senha estiver incorreta, exibirá uma mensagem de erro para o cliente insira a senha novamente.
     
     UC003 - Consultar Horários
