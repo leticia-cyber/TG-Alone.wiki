@@ -65,3 +65,5 @@
         3.a O cliente não poderá comparecer ao atendimento em nenhum dos horários disponíveis de sua manicure de escolha e desiste de fazer a reserva. A operação é cancelada.
         
 - **4. Diagrama de Caso de Uso UML:**
+
+![manicure drawio (1)](https://github.com/leticia-cyber/TG-Alone/assets/71861617/f084e5f5-4b46-4b04-831c-2ecfd75f9b6a)
