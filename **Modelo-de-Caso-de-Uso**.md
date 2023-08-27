@@ -19,7 +19,7 @@
     
 - **3. Caso de Uso Completo:**
     
-    [[UC001_TABELA.docx.docx](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/9433344d-b286-4ef9-87a1-24a12bd547bb/UC001_TABELA.docx.docx)](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/9433344d-b286-4ef9-87a1-24a12bd547bb/UC001_TABELA.docx.docx)
+    [[UC001_TABELA.docx.docx]
 
     
     - Tabela
