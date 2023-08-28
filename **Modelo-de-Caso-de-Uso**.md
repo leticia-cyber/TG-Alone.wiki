@@ -1,7 +1,7 @@
 - **1. Identificar casos de uso de negócio por ator(cumprir metas do usuário):**
      
 
-      4. Cadastrar Horários: (Ator - Salão)
+      1. Cadastrar Horários: (Ator - Salão)
         - A secretária do salão cadastra a agenda de disponibilidades dos profissionais de manicure no ínicio da semana.
         - O sistema atualiza a agenda dos profissionais no aplicativo com as disponibilidades cadastradas.
       
