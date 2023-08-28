@@ -1,5 +1,23 @@
+- **1. Identificar casos de uso de negócio por ator(cumprir metas do usuário):**
+     
 
+      4. Cadastrar Horários: (Ator - Salão)
+        - A secretária do salão cadastra a agenda de disponibilidades dos profissionais de manicure no ínicio da semana.
+        - O sistema atualiza a agenda dos profissionais no aplicativo com as disponibilidades cadastradas.
+      
+      2. Logar no sistema: (Ator - Cliente)
+        - O cliente abre o aplicativo e realiza o login.
+        - O sistema valida a senha a concede acesso à página principal.
 
+      3. Consultar Horários: (Ator - Cliente)
+        - O cliente seleciona o profissional e confere seus horários.
+        - O sistema realiza a reserva e envia uma notifição ao salão.
+
+      4. Marcar Horário: (Ator - Cliente)
+        - O cliente seleciona o profissional, confere seus horários e escolhe um para reservar.
+        - O sistema realiza a reserva e envia uma notifição ao salão.
+
+ 
 - **2. Descrição Resumida do Caso de Uso:**
     
     UC001 - Cadastrar Horários
@@ -14,7 +32,7 @@
     
     O caso de uso inicia-se quando o cliente deseja consultar os horários disponíveis para realizar seu atendimento. Ele abrirá o aplicativo e navegará pelos profissionais de manicure e suas agendas disponíveis para encontrar um horário de preferência.
     
-    UC004 - Marcar horário 
+    UC004 - Marcar Horário 
     
     O caso de uso inicia-se quando o cliente deseja marcar um horário para realizar seu atendimento. Ele abrirá o aplicativo e navegará pelos profissionais de manicure e suas agendas disponíveis para encontrar um horário de preferência(REF - UC003). Após escolher um horário o sistema deve reservá-lo, removê-lo das disponibilidades e notificar o salão.
     
