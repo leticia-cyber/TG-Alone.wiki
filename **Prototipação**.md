@@ -7,6 +7,7 @@
 4. Na Wiki do projeto apresentem imagens das telas e descrevam quais seus principais elementos e os seus objetivos. Vocês podem enviar o link interativo do protótipo.
 
 [Protótipo interativo (visão cliente)](https://www.figma.com/proto/Bwh6yuyeiuti5qkJp26RBq/Wireframes---Cliente?type=design&node-id=24-122&t=bvEslwR96iqHovDH-1&scaling=scale-down&page-id=0%3A1&starting-point-node-id=24%3A122&mode=design)
+<b>
 [Protótipo interativo (visão salão)](https://www.figma.com/proto/2Vf94wwaaU1VXrLnIGKF9z/Wireframes---Sal%C3%A3o?type=design&node-id=1-139&t=whOJOBVu22RVoaBs-1&scaling=scale-down&page-id=0%3A1&starting-point-node-id=1%3A139&mode=design)
 
 **Principais elementos e objetivos**
