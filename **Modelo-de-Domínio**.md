@@ -27,3 +27,52 @@ Salão de Beleza | O estabelecimento onde os serviços de manicure são oferecid
 <!--EndFragment-->
 </body>
 </html>
+
+<html>
+<body>
+<!--StartFragment-->
+
+Atributos | Descrição
+-- | --
+Cliente | - ID do cliente
+  | - Nome
+  | - Email
+  | - Senha (para login no aplicativo)
+Profissional de Manicure | - ID do profissional
+  | - Nome
+  | - Especialidade (ex. unhas de gel, manicure básica, etc.)
+Agendamento | - ID do agendamento
+  | - Data e hora do agendamento
+  | - Cliente associado
+  | - Profissional de manicure associado
+Horário Disponível | - ID do horário disponível
+  | - Data e hora
+  | - Profissional de manicure associado
+Aplicativo | - Funcionalidades para pesquisa de profissionais e agendamento
+Secretária | - Funções relacionadas ao gerenciamento de agendamentos por telefone
+Salão de Beleza | - Localização
+  | - Informações de contato
+
+
+<!--EndFragment-->
+</body>
+</html>
+
+
+<html>
+<body>
+<!--StartFragment-->
+
+Relacionamentos | Descrição
+-- | --
+Cliente realiza Agendamento | Um cliente pode realizar vários agendamentos.
+Profissional realiza Agendamento | Um profissional pode ter vários agendamentos.
+Profissional tem Horários Disponíveis | Cada profissional tem um conjunto de horários disponíveis.
+Aplicativo gerencia Agendamentos | O aplicativo é responsável pela gestão dos agendamentos.
+Secretária gerencia Agendamentos | A secretária anteriormente gerenciava agendamentos por telefone.
+Salão de Beleza tem Profissionais | O salão emprega os profissionais de manicure.
+
+
+<!--EndFragment-->
+</body>
+</html>
