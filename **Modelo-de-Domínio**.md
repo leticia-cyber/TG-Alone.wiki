@@ -1,8 +1,8 @@
-**1. Realize a modelagem de domínio para o projeto;
+**1. Realize a modelagem de domínio para o projeto;**
 
 ![Modelo de Domínio drawio](https://github.com/leticia-cyber/TG-Alone/assets/71861617/8ab45e6f-4684-487a-b92a-f6d060723546)
 
-**2. Vocês podem utilizar qualquer uma das 3 formas de realizar a modelagem, inclusive usar mais de uma forma;
+**2. Vocês podem utilizar qualquer uma das 3 formas de realizar a modelagem, inclusive usar mais de uma forma;**
 Modelo de Domínio e UML, Associações  e Classes descritivas.
 
-**3. Descreva como a modelagem foi realizada. Por exemplo, quais partes foram definidas usando padrões de análise e quais modificações foram realizadas; quais partes foram descritas tendo como base os casos de uso, etc.;
+**3. Descreva como a modelagem foi realizada. Por exemplo, quais partes foram definidas usando padrões de análise e quais modificações foram realizadas; quais partes foram descritas tendo como base os casos de uso, etc.;**
