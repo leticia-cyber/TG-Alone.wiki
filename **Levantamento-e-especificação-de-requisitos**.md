@@ -2,7 +2,7 @@ Levantamento de requisitos:
 
 1. Os requisitos do sistema devem ser formalizados em uma especificação de requisitos;
 2. O template das especificações suplementares pode ser utilizado para construir a especificação;
-**Segurança:**
+<p>**Segurança:**
 
 **Autenticação e Autorização:**
    - Os usuários devem ser autenticados de forma segura antes de acessar o sistema.
@@ -38,18 +38,18 @@ Levantamento de requisitos:
 **Desempenho:**
 
 **Tempo de Resposta Rápido:**
-    - O sistema deve oferecer tempos de resposta rápidos para ações comuns, como consulta e reserva de horários.
+     O sistema deve oferecer tempos de resposta rápidos para ações comuns, como consulta e reserva de horários.
 
 **Escalabilidade:**
-    - Deve ser possível dimensionar o sistema para lidar com um aumento no número de usuários e agendamentos sem degradação significativa de desempenho.
+     Deve ser possível dimensionar o sistema para lidar com um aumento no número de usuários e agendamentos sem degradação significativa de desempenho.
 
 **Otimização de Banco de Dados:**
-    - O banco de dados deve ser otimizado para consultas eficientes, garantindo que as informações sejam recuperadas rapidamente.
+     O banco de dados deve ser otimizado para consultas eficientes, garantindo que as informações sejam recuperadas rapidamente.
 
 **Cache:**
-    - O sistema pode usar técnicas de cache para armazenar em cache informações frequentemente acessadas, reduzindo a carga no servidor.
+     O sistema pode usar técnicas de cache para armazenar em cache informações frequentemente acessadas, reduzindo a carga no servidor.
 
-3. Crie uma seção para descrever os requisitos funcionais. Esses requisitos podem ser descritos utilizando casos de uso.
+**3. Crie uma seção para descrever os requisitos funcionais. Esses requisitos podem ser descritos utilizando casos de uso.**
 
 **1. Cadastrar Horários: (Ator - Salão)**
    - A secretária do salão deve ser capaz de acessar a funcionalidade de cadastro de horários no sistema.
@@ -95,34 +95,34 @@ Levantamento de requisitos:
 **5. Crie uma seção para descrever regras de negócio.**
 
 **Horários de Funcionamento do Salão:**
-   - O salão deve ter horários de funcionamento específicos, e os horários disponíveis para agendamento devem estar dentro desses limites.
+    O salão deve ter horários de funcionamento específicos, e os horários disponíveis para agendamento devem estar dentro desses limites.
 
 **Duração Mínima dos Atendimentos:**
-   - Cada agendamento deve ter uma duração mínima, garantindo que os profissionais de manicure tenham tempo suficiente para realizar seus serviços adequadamente.
+    Cada agendamento deve ter uma duração mínima, garantindo que os profissionais de manicure tenham tempo suficiente para realizar seus serviços adequadamente.
 
 **Limite de Agendamentos por Cliente:**
-   - Cada cliente pode ter um limite de agendamentos ativos ou pendentes em um determinado período de tempo para evitar agendamentos excessivos.
+    Cada cliente pode ter um limite de agendamentos ativos ou pendentes em um determinado período de tempo para evitar agendamentos excessivos.
 
 **Política de Cancelamento:**
-   - Deve haver uma política de cancelamento que define o prazo mínimo para o cliente cancelar um agendamento sem penalidades, como taxas de cancelamento.
+    Deve haver uma política de cancelamento que define o prazo mínimo para o cliente cancelar um agendamento sem penalidades, como taxas de cancelamento.
 
 **Notificações de Agendamento e Cancelamento:**
-   - O sistema deve enviar notificações aos clientes e ao salão quando um agendamento é feito, confirmado, alterado ou cancelado.
+    O sistema deve enviar notificações aos clientes e ao salão quando um agendamento é feito, confirmado, alterado ou cancelado.
 
 **Regras de Conflito de Agendamento:**
-   - O sistema deve evitar conflitos de agendamento, ou seja, não permitir que dois clientes agendem o mesmo profissional de manicure para o mesmo horário.
+    O sistema deve evitar conflitos de agendamento, ou seja, não permitir que dois clientes agendem o mesmo profissional de manicure para o mesmo horário.
 
 **Prioridade de Atendimento:**
-   - Se houver vários profissionais de manicure disponíveis, o sistema pode permitir que os clientes escolham o profissional de sua preferência ou, em alguns casos, o sistema pode atribuir automaticamente com base na disponibilidade e nas preferências do cliente.
+   Se houver vários profissionais de manicure disponíveis, o sistema pode permitir que os clientes escolham o profissional de sua preferência ou, em alguns casos, o sistema pode atribuir automaticamente com base na disponibilidade e nas preferências do cliente.
 
 **Armazenamento de Histórico de Atendimentos:**
-   - O sistema pode manter um histórico de atendimentos e agendamentos anteriores para cada cliente, facilitando o acompanhamento do histórico de serviços e preferências.
+    O sistema pode manter um histórico de atendimentos e agendamentos anteriores para cada cliente, facilitando o acompanhamento do histórico de serviços e preferências.
 
 **Política de Retenção de Dados:**
-    - Deve haver uma política clara de retenção de dados que determine por quanto tempo as informações dos clientes e agendamentos serão armazenadas e como serão excluídas quando não forem mais necessárias.
+     Deve haver uma política clara de retenção de dados que determine por quanto tempo as informações dos clientes e agendamentos serão armazenadas e como serão excluídas quando não forem mais necessárias.
 
 **Treinamento da Equipe:**
-    - A equipe do salão deve ser treinada para usar o sistema corretamente, entender as políticas e regras de negócio e garantir a consistência no atendimento aos clientes.
+     A equipe do salão deve ser treinada para usar o sistema corretamente, entender as políticas e regras de negócio e garantir a consistência no atendimento aos clientes.
 
 **Conformidade Legal e Regulatória:**
-    - O sistema deve estar em conformidade com todas as leis e regulamentos aplicáveis, incluindo regulamentações de proteção de dados, direitos do consumidor e licenças de negócios.
+     O sistema deve estar em conformidade com todas as leis e regulamentos aplicáveis, incluindo regulamentações de proteção de dados, direitos do consumidor e licenças de negócios.
