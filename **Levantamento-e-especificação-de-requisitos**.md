@@ -2,7 +2,7 @@ Levantamento de requisitos:
 
 1. Os requisitos do sistema devem ser formalizados em uma especificação de requisitos;
 2. O template das especificações suplementares pode ser utilizado para construir a especificação;
-<p>**Segurança:**
+<p> **Segurança:**
 
 **Autenticação e Autorização:**
    - Os usuários devem ser autenticados de forma segura antes de acessar o sistema.
@@ -90,7 +90,6 @@ Levantamento de requisitos:
    - O sistema deve ser facilmente mantido e atualizado pelos administradores do sistema, permitindo a adição de novos recursos e correção de eventuais problemas.
     - O sistema deve ser compatível com diferentes sistemas operacionais, garantindo que os clientes possam acessá-lo a partir de diferentes aparelhos de telefone (Android, iPhone). 
    - O sistema deve ser escalável para lidar com um aumento no número de profissionais de manicure e clientes cadastrados, bem como com a expansão do negócio do salão.
-   - O sistema deve estar em conformidade com as leis e regulamentações de proteção de dados, privacidade e segurança da informação relevantes para o Brasil.
 
 **5. Crie uma seção para descrever regras de negócio.**
 
