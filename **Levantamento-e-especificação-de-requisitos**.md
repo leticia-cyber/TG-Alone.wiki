@@ -1,7 +1,6 @@
-Levantamento de requisitos:
+## Levantamento de requisitos:
 
-1. Os requisitos do sistema devem ser formalizados em uma especificação de requisitos;
-2. O template das especificações suplementares pode ser utilizado para construir a especificação;
+**1-2. Os requisitos do sistema devem ser formalizados em uma especificação de requisitos. O template das especificações suplementares pode ser utilizado para construir a especificação;**
 <p> 
 
 **Segurança:**
