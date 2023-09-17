@@ -2,7 +2,9 @@ Levantamento de requisitos:
 
 1. Os requisitos do sistema devem ser formalizados em uma especificação de requisitos;
 2. O template das especificações suplementares pode ser utilizado para construir a especificação;
-<p> **Segurança:**
+<p> 
+
+**Segurança:**
 
 **Autenticação e Autorização:**
    - Os usuários devem ser autenticados de forma segura antes de acessar o sistema.
