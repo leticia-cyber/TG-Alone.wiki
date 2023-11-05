@@ -2,7 +2,7 @@ Welcome to the TG-Alone wiki!
 
 # Cenário de negócio, concepção do sistema e modelo de caso de uso
 
-### **Cenário de negócio / Concepção:**
+ **Cenário de negócio / Concepção:**
 
 1. O problema ou oportunidade percebida;
 2. A razão ou justificativa para esta demanda;
@@ -10,7 +10,7 @@ Welcome to the TG-Alone wiki!
 4. Identifique os clientes, usuários e demais envolvidos/impactados com o produto;
 5. Identifique os principais critérios de qualidade para o produto.
 
-### **Modelo de caso de uso:**
+**Modelo de caso de uso:**
 
 1. Identificar casos de uso de negócio por ator (cumprir metas do usuário);
 2. Descrever os casos de uso de forma resumida;
@@ -19,13 +19,13 @@ Welcome to the TG-Alone wiki!
 
 # **TG2 - Modelagem de negócio e prototipação**
 
-### **Modelo de Domínio:**
+ **Modelo de Domínio:**
 
 1. Realize a modelagem de domínio para o projeto;
 2. Vocês podem utilizar qualquer uma das 3 formas de realizar a modelagem, inclusive usar mais de uma forma;
 3. Descreva como a modelagem foi realizada. Por exemplo, quais partes foram definidas usando padrões de análise e quais modificações foram realizadas; quais partes foram descritas tendo como base os casos de uso, etc.;
 
-### **Prototipação:**
+ **Prototipação:**
 
 1. Tendo em vista as interações que os usuários terão com o sistema proposto, elabore a prototipação das telas e navegabilidade;
 2. Vocês podem construir wireframes (baixa fidelidade);
@@ -34,11 +34,11 @@ Welcome to the TG-Alone wiki!
 
 # **TG3 - Levantamento e especificação de requisitos**
 
-Levantamento de requisitos:
+**Levantamento de requisitos:**
 1. Utilize os artefatos produzidos até agora para realizar o levantamento dos principais requisitos do sistema proposto;
 2. Vocês podem realizar uma coleta colaborativa entre os componentes do grupo. Experimente fazer uma rodada sozinhos, levem seus requisitos para a reunião e definam os requisitos de forma colaborativa.
-Especificação de requisitos:
 
+**Especificação de requisitos:**
 1. Os requisitos do sistema devem ser formalizados em uma especificação de requisitos;
 2. O template das especificações suplementares pode ser utilizado para construir a especificação;
 3. Crie uma seção para descrever os requisitos funcionais. Esses requisitos podem ser descritos utilizando casos de uso.
@@ -55,14 +55,15 @@ Especificação de requisitos:
 
 # **TG5 - Modularização - Diagrama de componentes**
 
-Uso do diagrama de componentes para representar módulos/componentes do sistema.
+• Uso do diagrama de componentes para representar módulos/componentes do sistema.
 
 • Elabore uma visão de alto nível do sistema do projeto, utilizando o diagrama de componentes. Descreva o motivo de um componente estar conectado a outro.
 
 # **TG6 – Descrição da arquitetura do sistema**
 
-Utilizar o diagrama de pacotes para representar a arquitetura do sistema do projeto.
-Utilizar como base uma das arquiteturas apresentadas (camadas, limpa, microsserviços, etc).
+•Utilizar o diagrama de pacotes para representar a arquitetura do sistema do projeto.
+
+•Utilizar como base uma das arquiteturas apresentadas (camadas, limpa, microsserviços, etc).
 
 ## Sobre esta equipe
 
