@@ -8,4 +8,4 @@
 
 O componente **Aplicativo** está conectado ao componente **Salão** porque o aplicativo precisa acessar as informações sobre os profissionais de manicure e seus horários disponíveis para realizar as operações de agendamento.
 
-E o **Cliente** esta conectado ao **Aplicativo** pois é ele que irar acessar as informações do **Salão**.
+E o componente **Cliente** esta conectado ao  componente**Aplicativo** pois é ele que irar acessar as informações do  componente **Salão**.
