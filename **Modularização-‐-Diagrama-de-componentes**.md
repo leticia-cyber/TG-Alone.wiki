@@ -4,8 +4,9 @@
 
 • Atualizar a Wiki do projeto com o novo artefato.
 
-![TG5 drawio](https://github.com/leticia-cyber/TG-Alone/assets/71861617/2b530d8e-da6b-4fbf-9646-3f015cdc9b1b)
+![TG5_Modularicacao drawio](https://github.com/leticia-cyber/TG-Alone/assets/71861617/a6c48cc8-2df3-4c1d-8541-eab9f21e05ac)
 
-O componente **Aplicativo** está conectado ao componente **Salão** porque o aplicativo precisa acessar as informações sobre os profissionais de manicure e seus horários disponíveis para realizar as operações de agendamento.
 
-E o componente **Cliente** esta conectado ao  componente**Aplicativo** pois é ele que irar acessar as informações do  componente **Salão**.
+O componente **Gerenciamento Cliente** representa a interface do aplicativo, que precisa acessar o componente **Autenticador de cliente** para ter acesso ao **Gerenciamento do salão** para poder solicitar o **Gerenciamento de agendamento**.
+
+O componente **Servidor do salão** gerencia a lógica de negócios e as funcionalidades do sistema e é responsável por processar as solicitações dos clientes, o componente **API** fornece uma interface para o aplicativo cliente interagir com o banco de dados, ja o componente **Banco de dados** armazena as informações sobre os profissionais de manicure, seus horários de atendimentos disponíveis, e os agendamentos realizados..
