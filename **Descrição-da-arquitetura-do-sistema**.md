@@ -1,6 +1,6 @@
 Padrão de Arquitetura em Camadas
 ![Diagrama sem nome drawio](https://github.com/leticia-cyber/TG-Alone/assets/72558405/da0cd955-0309-4f4a-ab51-3dfd158a9df1)
-<p>
+
 # Descrição do fluxo de execução (cliente):
 
 Login<p>1- O cliente interage com a interface do usuário para fazer login. <p>
