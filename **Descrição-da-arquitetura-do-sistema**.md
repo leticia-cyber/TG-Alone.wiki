@@ -1,1 +1,27 @@
-![Diagrama sem nome drawio (6)](https://github.com/leticia-cyber/TG-Alone/assets/72558405/a514a2ad-a3b4-42a8-9127-476ef90a0ccd)
+Padrão de Arquitetura em Camadas
+![Diagrama sem nome drawio](https://github.com/leticia-cyber/TG-Alone/assets/72558405/da0cd955-0309-4f4a-ab51-3dfd158a9df1)
+
+Descrição do fluxo de execução (cliente):
+
+Login
+1- O cliente interage com a interface do usuário para fazer login.
+2- O controlador na camada de aplicação valida as credenciais.
+3- Se válido, o cliente é redirecionado para a Home; caso contrário, uma mensagem de erro é exibida.
+
+Marcar Horário
+1- O cliente navega - pela interface - na página de manicures e escolhe uma profissional para consultar os horários disponíveis.
+2- O controlador na camada de aplicação valida e processa as informações.
+4- O sistema valida a disponibilidade na camada de aplicação - e se houver - reserva, remove da disponibilidade e notifica o salão através da camada de serviços.
+
+Descrição do fluxo de execução (salão):
+
+Login
+1- O funcionário do salão interage com a interface do usuário para fazer login.
+2- O controlador na camada de aplicação valida as credenciais.
+3- Se válido, o funcionário é redirecionado para a Home (versão do salão). Caso contrário, uma mensagem de erro é exibida.
+
+Gerenciar Horários
+
+1- O salão interage com a interface do usuário para cadastrar horários.
+2- O controlador na camada de aplicação valida e processa as informações.
+3- A camada de serviços é acionada para atualizar o banco de dados.
