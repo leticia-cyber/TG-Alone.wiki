@@ -4,24 +4,24 @@ Padrão de Arquitetura em Camadas
 Descrição do fluxo de execução (cliente):
 
 Login
-1- O cliente interage com a interface do usuário para fazer login.
-2- O controlador na camada de aplicação valida as credenciais.
-3- Se válido, o cliente é redirecionado para a Home; caso contrário, uma mensagem de erro é exibida.
+1- O cliente interage com a interface do usuário para fazer login. <p>
+2- O controlador na camada de aplicação valida as credenciais.<p>
+3- Se válido, o cliente é redirecionado para a Home; caso contrário, uma mensagem de erro é exibida.<p>
 
 Marcar Horário
-1- O cliente navega - pela interface - na página de manicures e escolhe uma profissional para consultar os horários disponíveis.
-2- O controlador na camada de aplicação valida e processa as informações.
+1- O cliente navega - pela interface - na página de manicures e escolhe uma profissional para consultar os horários disponíveis.<p>
+2- O controlador na camada de aplicação valida e processa as informações.<p>
 4- O sistema valida a disponibilidade na camada de aplicação - e se houver - reserva, remove da disponibilidade e notifica o salão através da camada de serviços.
 
 Descrição do fluxo de execução (salão):
 
 Login
-1- O funcionário do salão interage com a interface do usuário para fazer login.
-2- O controlador na camada de aplicação valida as credenciais.
+1- O funcionário do salão interage com a interface do usuário para fazer login.<p>
+2- O controlador na camada de aplicação valida as credenciais.<p>
 3- Se válido, o funcionário é redirecionado para a Home (versão do salão). Caso contrário, uma mensagem de erro é exibida.
 
 Gerenciar Horários
 
-1- O salão interage com a interface do usuário para cadastrar horários.
-2- O controlador na camada de aplicação valida e processa as informações.
+1- O salão interage com a interface do usuário para cadastrar horários.<p>
+2- O controlador na camada de aplicação valida e processa as informações.<p>
 3- A camada de serviços é acionada para atualizar o banco de dados.
