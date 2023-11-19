@@ -1,5 +1,1 @@
-**Utilizar o diagrama de pacotes para representar a arquitetura do sistema do projeto.**
-
-**Utilizar como base uma das arquiteturas apresentadas (camadas, limpa, microsserviços, etc).**
-
-**Atualizar a Wiki do projeto.**
+![Diagrama sem nome drawio (6)](https://github.com/leticia-cyber/TG-Alone/assets/72558405/a514a2ad-a3b4-42a8-9127-476ef90a0ccd)
