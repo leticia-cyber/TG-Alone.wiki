@@ -27,3 +27,10 @@ Os seguintes padrões GRASP foram aplicados para definir adequadamente responsab
 
 ![TG4-Refeito drawio](https://github.com/leticia-cyber/TG-Alone/assets/71861617/d9a7b187-8ac4-4161-8b62-f48fa90e73d0)
 
+Padrões GRASP Aplicados:
+
+Controller (Controlador): O controle da interação entre a interface do cliente e o sistema é atribuído a um controlador, representado pela entidade "Sistema". Ele recebe os pedidos do cliente e coordena as ações necessárias.
+
+Information Expert (Especialista em Informação): A classe "Sistema" é escolhida para criar instâncias de agendamentos e coordenar as verificações de disponibilidade, pois ela possui as informações necessárias para realizar essas tarefas.
+
+Creator (Criador): Foi identificada a necessidade de criar uma instância de agendamento quando o cliente solicita um agendamento. Assim, a responsabilidade de criar essa instância é atribuída à classe "Sistema".
