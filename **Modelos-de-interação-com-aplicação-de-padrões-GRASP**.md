@@ -20,3 +20,8 @@ Os seguintes padrões GRASP foram aplicados para definir adequadamente responsab
 - **Herança:** O objeto **Cliente** herda de uma classe abstrata de usuário, o que garante que todos os clientes tenham as mesmas características e comportamentos básicos.
 - **Polimorfismo:** O objeto **App** pode ser usado para agendar diferentes tipos de serviços, o que garante que o sistema seja flexível e possa ser adaptado a novas necessidades.
 - **Abstração:** O sistema foi projetado de forma abstrata, o que permite que ele seja facilmente reutilizado em outros sistemas.
+
+
+TG4 _ Refeito 
+![TG4_Refeito drawio](https://github.com/leticia-cyber/TG-Alone/assets/71861617/c03a53f0-e58b-4d17-a7a3-a6b511beb916)
+
