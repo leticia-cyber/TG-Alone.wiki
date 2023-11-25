@@ -11,6 +11,7 @@ O componente **Gerenciamento Cliente** representa a interface do aplicativo, que
 
 O componente **Servidor do salão** gerencia a lógica de negócios e as funcionalidades do sistema e é responsável por processar as solicitações dos clientes, o componente **API** fornece uma interface para o aplicativo cliente interagir com o banco de dados, ja o componente **Banco de dados** armazena as informações sobre os profissionais de manicure, seus horários de atendimentos disponíveis, e os agendamentos realizados..
 
+TG5_Refeito
 
 ***
 
