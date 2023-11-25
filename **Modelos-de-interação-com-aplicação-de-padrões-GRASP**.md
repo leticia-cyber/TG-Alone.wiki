@@ -23,5 +23,5 @@ Os seguintes padrões GRASP foram aplicados para definir adequadamente responsab
 
 
 TG4 _ Refeito 
-![TG4_Refeito drawio](https://github.com/leticia-cyber/TG-Alone/assets/71861617/c03a53f0-e58b-4d17-a7a3-a6b511beb916)
+![TG4_Refeito drawio](https://github.com/leticia-cyber/TG-Alone/assets/71861617/c03a53f0-e58b-4d17-a7a3-a6b511beb916) 
 
