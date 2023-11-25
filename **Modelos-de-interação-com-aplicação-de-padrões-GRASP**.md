@@ -22,7 +22,7 @@ Os seguintes padrões GRASP foram aplicados para definir adequadamente responsab
 - **Abstração:** O sistema foi projetado de forma abstrata, o que permite que ele seja facilmente reutilizado em outros sistemas.
 
 
-**TG4 _ Refeito **
+## TG4 _ Refeito 
 
 
 ![TG4-Refeito drawio](https://github.com/leticia-cyber/TG-Alone/assets/71861617/d9a7b187-8ac4-4161-8b62-f48fa90e73d0)
