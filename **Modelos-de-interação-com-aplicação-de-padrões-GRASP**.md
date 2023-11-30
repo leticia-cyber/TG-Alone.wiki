@@ -42,6 +42,6 @@ Creator (Criador): Foi identificada a necessidade de criar uma instância de age
 
 **Controller** (Controlador): O controle da interação entre a interface do cliente e o sistema é atribuído a um controlador, representado pela entidade "Sistema". Ele recebe os pedidos do cliente e coordena as ações necessárias.
 
-**Information Expert **(Especialista em Informação): A classe "TelaAgendamento" é escolhida para criar instâncias de agendamentos e coordenar as verificações de disponibilidade, pois ela possui as informações necessárias para realizar essas tarefas.
+**Information Expert** (Especialista em Informação): A classe "TelaAgendamento" é escolhida para criar instâncias de agendamentos e coordenar as verificações de disponibilidade, pois ela possui as informações necessárias para realizar essas tarefas.
 
 **Creator** (Criador): Foi identificada a necessidade de criar uma instância de agendamento quando o cliente solicita um agendamento. Assim, a responsabilidade de criar essa instância é atribuída à classe "TelaAgendamento".
